@@ -1,3 +1,3 @@
 ---
 References: 
-https://github.com/double12gzh/nvim/wiki
+- https://github.com/double12gzh/nvim/wiki
